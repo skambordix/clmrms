@@ -1,0 +1,12 @@
+{
+  "name": "clmrms-ai-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small server that lets the CLMRMS user dashboard check grammar with Claude",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
